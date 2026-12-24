@@ -1,2 +1,2 @@
-# Golden-Gambit-chess-
-So basically I make chess variants and stuff. I mean it's pretty cool I guess 
+# Ai guy
+ Ai image maker guy dude pal
